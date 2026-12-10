@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+/* Accessible keyboard focus indicators across modern and legacy browsers */
+a:focus,
+button:focus,
+[tabindex]:focus {
+  outline: 2px solid #b91c1c;
+  outline-offset: 2px;
+}
+
+a:focus:not(:focus-visible),
+button:focus:not(:focus-visible),
+[tabindex]:focus:not(:focus-visible) {
+  outline: none;
+}
+
+a:focus-visible,
+button:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid #b91c1c;
+  outline-offset: 2px;
+}
+
+/* Fallbacks for older devices lacking CSS individual transform properties (iOS < 14.1, Chrome < 104) */
+@supports not (translate: 0) {
+  .-translate-x-1\/2 {
+    -webkit-transform: translateX(-50%);
+    transform: translateX(-50%);
+  }
+
+  .-translate-y-1\/2 {
+    -webkit-transform: translateY(-50%);
+    transform: translateY(-50%);
+  }
+
+  .rotate-180 {
+    -webkit-transform: rotate(180deg);
+    transform: rotate(180deg);
+  }
+}
+
+/* Fallback for 4:3 aspect ratio on older devices lacking CSS aspect-ratio (iOS < 15, Chrome < 88) */
+.aspect-4-3-box {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+}
+
+@supports not (aspect-ratio: 4 / 3) {
+  .aspect-4-3-box {
+    height: 0;
+    padding-bottom: 75%;
+  }
+
+  .aspect-4-3-box > picture,
+  .aspect-4-3-box > img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .aspect-4-3-box > picture > img {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+/* Respect user reduced motion preferences (WCAG 2.3.3) */
+@media (prefers-reduced-motion: reduce) {
+  html,
+  body,
+  * {
+    scroll-behavior: auto !important;
+  }
+
+  .animate-spin,
+  .animate-ping,
+  .animate-pulse,
+  .animate-bounce {
+    animation: none !important;
+  }
+
+  .transition-all,
+  .transition-transform,
+  .transition-colors,
+  .transition-opacity {
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Atacadão do Gás",
+  "description": "Distribuidora Atacadão do Gás em Guará e região - DF. Peça seu gás com rapidez, segurança e o melhor preço de Brasília.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
