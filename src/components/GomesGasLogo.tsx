@@ -90,7 +90,7 @@ export function GomesGasFlame({ className = 'w-10 h-10' }: { className?: string 
 }
 
 export const GOMES_GAS_LOGO_IMAGE =
-  '/assets/aistudio/Gemini_Generated_Image_e43jcbe43jcbe43j_f3c7c0b1.jpeg';
+  '/assets/aistudio/gomes_gas_logo_b8181f.png';
 
 export default function GomesGasLogo({
   size = 'md',

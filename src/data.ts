@@ -42,8 +42,7 @@ export const DEPOT_LOCATIONS: DepotLocation[] = [
     whatsappLink:
       'https://wa.me/5561996933501?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20g%C3%A1s%20na%20unidade%20Riacho%20Fundo%20I.',
     mapQuery: 'Riacho Fundo I CLN 5 Bloco K, Brasília - DF, 71805-531',
-    mapsUrl:
-      'https://www.google.com/maps/search/?api=1&query=Riacho+Fundo+I+CLN+5+Bloco+K+lotes+3%2F4+Bras%C3%ADlia+DF+71805-531',
+    mapsUrl: GOOGLE_MAPS_LINK,
   },
   {
     id: 'estrutural',
