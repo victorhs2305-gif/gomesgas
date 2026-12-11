@@ -39,9 +39,9 @@ export const DEPOT_LOCATIONS: DepotLocation[] = [
     hours: 'Seg a Sáb: 07:00–20:30 | Dom: 07:00–15:00',
     phone: '(61) 3399-6898',
     phoneTel: '6133996898',
-    whatsapp: '(61) 98491-1805',
+    whatsapp: '(61) 99693-3501',
     whatsappLink:
-      'https://wa.me/5561984911805?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20g%C3%A1s%20na%20unidade%20Riacho%20Fundo%20I.',
+      'https://wa.me/5561996933501?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20g%C3%A1s%20na%20unidade%20Riacho%20Fundo%20I.',
     mapQuery: 'Riacho Fundo I CLN 5 Bloco K, Brasília - DF, 71805-531',
     mapsUrl:
       'https://www.google.com/maps/search/?api=1&query=Riacho+Fundo+I+CLN+5+Bloco+K+lotes+3%2F4+Bras%C3%ADlia+DF+71805-531',
@@ -179,7 +179,7 @@ export const PRODUCTS: Product[] = [
 ];
 
 export const SERVICE_AREAS: ServiceArea[] = [
-  { id: '1', name: 'Cidade Estrutural' },
+  { id: '1', name: 'Riacho Fundo I' },
   { id: '2', name: 'Vicente Pires' },
   { id: '3', name: 'Asa Sul e Asa Norte' },
   { id: '4', name: 'Park Way' },
@@ -189,6 +189,7 @@ export const SERVICE_AREAS: ServiceArea[] = [
   { id: '8', name: 'Colônia Agrícola Sucupira' },
   { id: '9', name: 'Colônia Agrícola Canegae' },
   { id: '10', name: 'Setor de Chácaras Lúcio Costa' },
+  { id: '11', name: 'Cidade Estrutural' },
 ];
 
 export const PAYMENT_METHODS: PaymentMethod[] = [
