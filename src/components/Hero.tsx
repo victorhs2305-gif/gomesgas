@@ -83,11 +83,7 @@ export default function Hero() {
               
               {/* Circular framing border */}
               <div className="relative w-72 h-72 sm:w-80 sm:h-80 rounded-full p-2 bg-gradient-to-b from-amber-400 via-orange-500 to-[#b8181f] shadow-2xl border border-amber-300">
-                <div className="w-full h-full rounded-full overflow-hidden bg-gradient-to-br from-[#d92027] via-[#b8181f] to-[#7f0d12] flex items-center justify-center relative shadow-inner px-4">
-                  <div
-                    aria-hidden="true"
-                    className="absolute inset-3 rounded-full border border-amber-300/35 pointer-events-none"
-                  />
+                <div className="w-full h-full rounded-full overflow-hidden bg-[#ce141f] flex items-center justify-center relative shadow-inner px-4">
                   <GomesGasLogo
                     theme="dark"
                     size="lg"

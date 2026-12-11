@@ -89,35 +89,27 @@ export function GomesGasFlame({ className = 'w-10 h-10' }: { className?: string 
   );
 }
 
+export const GOMES_GAS_LOGO_IMAGE =
+  '/assets/aistudio/Gemini_Generated_Image_e43jcbe43jcbe43j_f3c7c0b1.jpeg';
+
 export default function GomesGasLogo({
-  theme = 'light',
   size = 'md',
   className = '',
 }: GomesGasLogoProps) {
-  const isDark = theme === 'dark';
-
-  const iconSizes = {
-    sm: 'w-9 h-9 sm:w-11 sm:h-11',
-    md: 'w-12 h-12 sm:w-14 sm:h-14',
-    lg: 'w-16 h-16 sm:w-20 sm:h-20',
-  };
-
-  const textSizes = {
-    sm: 'text-xl sm:text-2xl',
-    md: 'text-2xl sm:text-3xl',
-    lg: 'text-3xl sm:text-4xl',
+  const sizeClasses = {
+    sm: 'h-10 w-auto rounded-lg',
+    md: 'h-14 sm:h-16 w-auto rounded-xl border border-amber-400/40 shadow-md',
+    lg: 'w-full h-auto',
   };
 
   return (
-    <div className={`inline-flex items-center select-none ${className}`}>
-      <GomesGasFlame className={`${iconSizes[size]} shrink-0 drop-shadow-sm -mr-1.5`} />
-      <span
-        className={`font-black tracking-tight uppercase leading-none whitespace-nowrap ${textSizes[size]} ${
-          isDark ? 'text-white drop-shadow-md' : 'text-[#b8181f]'
-        }`}
-      >
-        GOMES GÁS
-      </span>
-    </div>
+    <img
+      src={GOMES_GAS_LOGO_IMAGE}
+      alt="Gomes Gás"
+      width={3423}
+      height={1184}
+      decoding="async"
+      className={`block object-contain select-none ${sizeClasses[size]} ${className}`}
+    />
   );
 }

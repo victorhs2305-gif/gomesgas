@@ -1,5 +1,4 @@
 import { Product, Review, FAQ, ServiceArea, PaymentMethod, DepotLocation } from './types';
-import gasP20Img from './assets/images/gas_p20_cilindro_v2_1797003999754.jpg';
 
 export const COMPANY_NAME = 'Gomes Gás';
 export const INSTAGRAM_HANDLE = '@gomesgasrf';
@@ -14,7 +13,7 @@ export const EMAIL_ADDRESS = 'contato@gomesgas.com.br';
 export const WHATSAPP_LINK =
   'https://wa.me/5561996933501?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20g%C3%A1s%20na%20Gomes%20G%C3%A1s.';
 export const GOOGLE_MAPS_LINK =
-  'https://www.google.com/maps/search/?api=1&query=Riacho+Fundo+I+CLN+5+Bloco+K+lotes+3%2F4+Bras%C3%ADlia+DF+71805-531';
+  'https://www.google.com/maps/place/Gomes+G%C3%A1s/@-15.878613,-48.015405,17z/data=!3m1!4b1!4m6!3m5!1s0x935a2dc3f866e967:0x4378c49cf090bd73!8m2!3d-15.878613!4d-48.015405!16s%2Fg%2F11j62dkl5d?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D';
 export const PROMO_BANNER_IMAGE = '/assets/aistudio/WhatsApp_Image_2026-12-08_at_18.25.25_585b71ad.jpeg';
 export const ABOUT_IMAGES = {
   yard: '/assets/aistudio/WhatsApp_Image_2026-12-08_at_18.27.31_7f8627e0.jpeg',
@@ -162,7 +161,7 @@ export const PRODUCTS: Product[] = [
     badge: 'EMPILHADEIRAS',
     subtitle: 'ESPECIALMENTE PROJETADO PARA EMPILHADEIRAS!',
     description: 'Cilindro de 20kg com válvula específica para empilhadeiras industriais, garantindo rendimento e segurança certificada pela ANP.',
-    image: gasP20Img,
+    image: '/images/p20-cilindro.jpg',
     availability: 'Pronta Entrega',
     popular: true,
   },
