@@ -123,7 +123,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center space-x-2">
                 <Phone className="w-4 h-4 text-amber-300 shrink-0" aria-hidden="true" />
-                <a href={`tel:${PHONE_TEL}`} aria-label={`Ligar para ${PHONE_NUMBER}`} className="py-1.5 hover:text-amber-300 font-bold text-white transition-colors">{PHONE_NUMBER} (Cidade Estrutural)</a>
+                <a href={`tel:${PHONE_TEL}`} aria-label={`Ligar para ${PHONE_NUMBER}`} className="py-1.5 hover:text-amber-300 font-bold text-white transition-colors">{PHONE_NUMBER}</a>
               </li>
               <li className="flex items-center space-x-2">
                 <MapPin className="w-4 h-4 text-amber-300 shrink-0" aria-hidden="true" />
@@ -134,7 +134,7 @@ export default function Footer() {
                   aria-label="Ver localização no Google Maps (abre em nova aba)"
                   className="py-1.5 hover:text-amber-300 transition-colors"
                 >
-                  {COMPANY_NAME} • Cidade Estrutural e Regiões do DF
+                  {COMPANY_NAME} • Distrito Federal e Entorno
                 </a>
               </li>
               <li className="flex items-center space-x-2 pt-1">

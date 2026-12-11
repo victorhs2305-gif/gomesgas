@@ -5,16 +5,16 @@ export const COMPANY_NAME = 'Gomes Gás';
 export const INSTAGRAM_HANDLE = '@gomesgasrf';
 export const INSTAGRAM_LINK = 'https://www.instagram.com/gomesgasrf/';
 
-// Número geral da página: Unidade Cidade Estrutural
-export const PHONE_NUMBER = '(61) 3465-7618';
-export const PHONE_TEL = '6134657618';
-export const WHATSAPP_NUMBER_DISPLAY = '(61) 98424-5025';
-export const WHATSAPP_NUMBER = '5561984245025';
+// Número geral da página
+export const PHONE_NUMBER = '(61) 3399-6898';
+export const PHONE_TEL = '6133996898';
+export const WHATSAPP_NUMBER_DISPLAY = '(61) 99693-3501';
+export const WHATSAPP_NUMBER = '5561996933501';
 export const EMAIL_ADDRESS = 'contato@gomesgas.com.br';
 export const WHATSAPP_LINK =
-  'https://wa.me/5561984245025?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20g%C3%A1s%20na%20Gomes%20G%C3%A1s.';
+  'https://wa.me/5561996933501?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20g%C3%A1s%20na%20Gomes%20G%C3%A1s.';
 export const GOOGLE_MAPS_LINK =
-  'https://www.google.com/maps/search/?api=1&query=Gomes+G%C3%A1s+Cidade+Estrutural+St.+Leste+Quadra+01+Conjunto+04+Lote+23+Bras%C3%ADlia+DF';
+  'https://www.google.com/maps/search/?api=1&query=Riacho+Fundo+I+CLN+5+Bloco+K+lotes+3%2F4+Bras%C3%ADlia+DF+71805-531';
 export const PROMO_BANNER_IMAGE = '/assets/aistudio/WhatsApp_Image_2026-12-08_at_18.25.25_585b71ad.jpeg';
 export const ABOUT_IMAGES = {
   yard: '/assets/aistudio/WhatsApp_Image_2026-12-08_at_18.27.31_7f8627e0.jpeg',
@@ -48,7 +48,7 @@ export const DEPOT_LOCATIONS: DepotLocation[] = [
   },
   {
     id: 'estrutural',
-    unitLabel: 'Unidade Geral',
+    unitLabel: 'Unidade 02',
     shortLabel: 'Cidade Estrutural',
     name: 'Gomes Gás - Cidade Estrutural',
     region: 'Cidade Estrutural - DF',
@@ -59,7 +59,6 @@ export const DEPOT_LOCATIONS: DepotLocation[] = [
     whatsapp: '(61) 98424-5025',
     whatsappLink:
       'https://wa.me/5561984245025?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20g%C3%A1s%20na%20unidade%20Cidade%20Estrutural.',
-    isMain: true,
     mapQuery: 'St. Leste Quadra 01 conjunto 04 lote 23, Cidade Estrutural, Brasília - DF, 71266-030',
     mapsUrl:
       'https://www.google.com/maps/search/?api=1&query=St.+Leste+Quadra+01+conjunto+04+lote+23+Cidade+Estrutural+Bras%C3%ADlia+DF+71266-030',
@@ -128,28 +127,8 @@ export const DEPOT_LOCATIONS: DepotLocation[] = [
       'https://www.google.com/maps/search/?api=1&query=Gomes+G%C3%A1s+Park+Way+Bras%C3%ADlia+DF',
   },
   {
-    id: 'ceilandia',
-    unitLabel: 'Unidade 06',
-    shortLabel: 'Ceilândia',
-    name: 'Gomes Gás - Ceilândia',
-    region: 'Ceilândia - DF',
-    category: 'Companhia de gás',
-    rating: '5,0',
-    ratingCount: 2,
-    address: 'St. N QNN 05, Conj. E, Lote 03 — Ceilândia, Brasília - DF, 72225-055',
-    hours: 'Seg a Sáb: 08:00–20:00 | Dom: 08:00–15:00',
-    phone: '(61) 99420-3082',
-    phoneTel: '61994203082',
-    whatsapp: '(61) 99420-3082',
-    whatsappLink:
-      'https://wa.me/5561994203082?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20g%C3%A1s%20na%20unidade%20Ceil%C3%A2ndia.',
-    mapQuery: 'QNN 5 Conjunto E Lote 3, Ceilândia, Brasília - DF, 72225-055',
-    mapsUrl:
-      'https://www.google.com/maps/search/?api=1&query=St.+N+Qnn+05+Conj.+E+Lote+03+Ceil%C3%A2ndia+Bras%C3%ADlia+DF+72225-055',
-  },
-  {
     id: 'guara-lucio-costa',
-    unitLabel: 'Unidade 07',
+    unitLabel: 'Unidade 06',
     shortLabel: 'Guará e Lúcio Costa',
     name: 'Gomes Gás - Guará I e II / Lúcio Costa',
     region: 'Guará I e II / Lúcio Costa - DF',
@@ -201,17 +180,15 @@ export const PRODUCTS: Product[] = [
 
 export const SERVICE_AREAS: ServiceArea[] = [
   { id: '1', name: 'Cidade Estrutural' },
-  { id: '2', name: 'Riacho Fundo I' },
-  { id: '3', name: 'Vicente Pires' },
-  { id: '4', name: 'Ceilândia' },
-  { id: '5', name: 'Asa Sul e Asa Norte' },
-  { id: '6', name: 'Park Way' },
-  { id: '7', name: 'Guará I e II' },
-  { id: '8', name: 'Lúcio Costa' },
-  { id: '9', name: 'Colônia Agrícola Guará Park' },
-  { id: '10', name: 'Colônia Agrícola Sucupira' },
-  { id: '11', name: 'Colônia Agrícola Canegae' },
-  { id: '12', name: 'Setor de Chácaras Lúcio Costa' },
+  { id: '2', name: 'Vicente Pires' },
+  { id: '3', name: 'Asa Sul e Asa Norte' },
+  { id: '4', name: 'Park Way' },
+  { id: '5', name: 'Guará I e II' },
+  { id: '6', name: 'Lúcio Costa' },
+  { id: '7', name: 'Colônia Agrícola Guará Park' },
+  { id: '8', name: 'Colônia Agrícola Sucupira' },
+  { id: '9', name: 'Colônia Agrícola Canegae' },
+  { id: '10', name: 'Setor de Chácaras Lúcio Costa' },
 ];
 
 export const PAYMENT_METHODS: PaymentMethod[] = [
@@ -285,7 +262,7 @@ export const FAQS: FAQ[] = [
   {
     id: 'faq-1',
     question: 'Qual o tempo médio de entrega da Gomes Gás no DF?',
-    answer: 'Nosso tempo médio de entrega é de 15 a 25 minutos na Cidade Estrutural, Riacho Fundo I, Vicente Pires, Ceilândia, Asa Sul, Asa Norte, Park Way, Guará e Lúcio Costa. Temos depósitos estratégicos para garantir entrega imediata.',
+    answer: 'Nosso tempo médio de entrega é de 15 a 25 minutos na Cidade Estrutural, Riacho Fundo I, Vicente Pires, Asa Sul, Asa Norte, Park Way, Guará e Lúcio Costa. Temos depósitos estratégicos para garantir entrega imediata.',
   },
   {
     id: 'faq-2',

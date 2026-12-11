@@ -43,14 +43,14 @@ export default function Hero() {
               Revendedor autorizado <strong className="text-gray-900">Nacional Gás</strong> certificado pela <strong className="text-gray-900">ANP</strong> com garantia de procedência e lacre de segurança. Atendemos com botijões P13, P20 e P45 direto na sua porta!
             </p>
 
-            {/* Action buttons — Número da Estrutural como geral da página */}
+            {/* Action buttons */}
             <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start space-y-3 sm:space-y-0 sm:space-x-4 pt-2">
               <a
                 href={WHATSAPP_LINK}
                 target="_blank"
                 rel="noopener noreferrer"
                 id="hero-whatsapp-cta"
-                aria-label={`Peça seu gás pelo WhatsApp da Cidade Estrutural ${WHATSAPP_NUMBER_DISPLAY} (abre em nova aba)`}
+                aria-label={`Peça seu gás pelo WhatsApp ${WHATSAPP_NUMBER_DISPLAY} (abre em nova aba)`}
                 className="w-full sm:w-auto flex items-center justify-center space-x-3 bg-[#15803d] hover:bg-[#166534] text-white font-black text-base sm:text-lg py-4 px-7 rounded-2xl shadow-lg shadow-green-700/20 hover:scale-[1.02] active:scale-[0.98] transition-all duration-200"
               >
                 <WhatsAppIcon className="w-6 h-6 fill-white shrink-0" />
@@ -60,7 +60,7 @@ export default function Hero() {
               <a
                 href={`tel:${PHONE_TEL}`}
                 id="hero-phone-cta"
-                aria-label={`Ligar para a Cidade Estrutural ${PHONE_NUMBER}`}
+                aria-label={`Ligar para ${PHONE_NUMBER}`}
                 className="w-full sm:w-auto flex items-center justify-center space-x-3 bg-[#b8181f] hover:bg-[#991b1b] text-white font-bold text-base sm:text-lg py-4 px-7 rounded-2xl shadow-lg hover:scale-[1.02] active:scale-[0.98] transition-all duration-200 border border-amber-400/60"
               >
                 <Phone className="w-5 h-5 text-amber-300 shrink-0" aria-hidden="true" />

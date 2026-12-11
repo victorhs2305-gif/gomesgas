@@ -47,11 +47,11 @@ export default function AreasPayment() {
                 href={GOOGLE_MAPS_LINK}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label={`Ver localização da ${COMPANY_NAME} na Cidade Estrutural / DF no Google Maps (abre em nova aba)`}
+                aria-label={`Ver localização da ${COMPANY_NAME} no Distrito Federal no Google Maps (abre em nova aba)`}
                 className="flex items-center space-x-2 bg-black/25 hover:bg-black/35 border border-amber-300/40 px-5 py-3 rounded-xl transition-colors m-1.5"
               >
                 <MapPin className="w-4 h-4 text-amber-300" aria-hidden="true" />
-                <span>{COMPANY_NAME} • Cidade Estrutural / DF</span>
+                <span>{COMPANY_NAME} • Distrito Federal</span>
                 <ExternalLink className="w-3.5 h-3.5 opacity-90" aria-hidden="true" />
               </a>
             </div>
