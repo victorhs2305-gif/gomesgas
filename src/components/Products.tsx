@@ -45,16 +45,24 @@ export default function Products() {
 
                   {/* Product Image Area */}
                   <div className="p-8 pb-4 bg-gray-50 flex items-center justify-center relative overflow-hidden h-72">
-                    <OptimizedImg
-                      src={product.image}
-                      alt={product.name}
-                      width={260}
-                      height={224}
-                      loading="lazy"
-                      decoding="async"
-                      className="max-h-56 object-contain group-hover:scale-105 transition-transform duration-500 rounded-2xl"
-                      referrerPolicy="no-referrer"
-                    />
+                    <div className="w-56 h-56 bg-white rounded-2xl flex items-center justify-center overflow-hidden">
+                      <OptimizedImg
+                        src={product.image}
+                        alt={product.name}
+                        width={224}
+                        height={224}
+                        loading="lazy"
+                        decoding="async"
+                        className={`object-contain group-hover:scale-105 transition-transform duration-500 ${
+                          product.id === 'p13'
+                            ? 'max-h-36'
+                            : product.id === 'p20'
+                              ? 'max-h-44'
+                              : 'max-h-56'
+                        }`}
+                        referrerPolicy="no-referrer"
+                      />
+                    </div>
                   </div>
 
                   {/* Content */}
@@ -96,63 +104,6 @@ export default function Products() {
                         className="w-full flex items-center justify-center space-x-2 font-black py-3.5 px-6 rounded-2xl transition-all duration-200 shadow-md bg-[#15803d] hover:bg-[#166534] text-white hover:shadow-green-700/20"
                       >
                         <WhatsAppIcon className="w-5 h-5 fill-white" />
-                        <span>Peça seu gás!</span>
-                      </a>
-                    </div>
-                  </div>
-                </article>
-            ))}
-          </div>
-
-          {/* Bottom row: Accessory Kit & P8 centered */}
-          <div className={`grid gap-8 mx-auto ${PRODUCTS.slice(3).length === 1 ? 'grid-cols-1 max-w-md' : 'grid-cols-1 md:grid-cols-2 max-w-4xl'}`}>
-            {PRODUCTS.slice(3).map((product) => (
-                <article
-                  key={product.id}
-                  className="bg-white rounded-3xl overflow-hidden border border-gray-200 shadow-lg hover:shadow-xl flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 group"
-                >
-                  {/* Product Image Area */}
-                  <div className="p-6 bg-gray-50 flex items-center justify-center relative overflow-hidden h-56">
-                    <OptimizedImg
-                      src={product.image}
-                      alt={product.name}
-                      width={220}
-                      height={176}
-                      loading="lazy"
-                      decoding="async"
-                      className="max-h-44 object-contain group-hover:scale-105 transition-transform duration-500 rounded-xl"
-                      referrerPolicy="no-referrer"
-                    />
-                  </div>
-
-                  {/* Content */}
-                  <div className="p-6 flex-grow flex flex-col justify-between">
-                    <div>
-                      <h3 className="text-xl font-black text-gray-900">{product.name}</h3>
-                      {product.subtitle && (
-                        <p className="text-[#b8181f] font-extrabold text-[10px] tracking-wider uppercase mt-1">
-                          {product.subtitle}
-                        </p>
-                      )}
-                      <p className="text-gray-700 font-sans text-xs mt-2 leading-relaxed">
-                        {product.description}
-                      </p>
-                    </div>
-
-                    <div className="mt-6 pt-4 border-t border-gray-100">
-                      <div className="flex items-center space-x-2 text-xs font-semibold text-gray-700 mb-3">
-                        <span aria-hidden="true" className="w-1.5 h-1.5 rounded-full bg-green-600"></span>
-                        <span>Disponibilidade: <strong className="text-green-800">Pronta Entrega</strong></span>
-                      </div>
-
-                      <a
-                        href={WHATSAPP_LINK}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label={`Pedir ${product.name} pelo WhatsApp (abre em nova aba)`}
-                        className="w-full flex items-center justify-center space-x-2 bg-[#b8181f] hover:bg-[#991b1b] text-white font-black py-3.5 px-5 rounded-xl transition-all duration-200 shadow-sm"
-                      >
-                        <WhatsAppIcon className="w-4 h-4 fill-amber-300" />
                         <span>Peça seu gás!</span>
                       </a>
                     </div>

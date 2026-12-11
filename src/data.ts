@@ -1,4 +1,5 @@
 import { Product, Review, FAQ, ServiceArea, PaymentMethod, DepotLocation } from './types';
+import gasP20Img from './assets/images/gas_p20_cilindro_v2_1797003999754.jpg';
 
 export const COMPANY_NAME = 'Gomes Gás';
 export const INSTAGRAM_HANDLE = '@gomesgasrf';
@@ -24,10 +25,27 @@ export const ABOUT_IMAGES = {
 export const BUSINESS_HOURS = {
   weekdays: 'Segunda a Sábado das 8h às 20h',
   sunday: 'Domingo das 8h às 15h',
-  fullText: 'Segunda a Sábado das 8h às 20h | Domingo das 8h às 15h (Ceilândia 24h)',
+  fullText: 'Segunda a Sábado das 8h às 20h | Domingo das 8h às 15h',
 };
 
 export const DEPOT_LOCATIONS: DepotLocation[] = [
+  {
+    id: 'riacho-fundo',
+    unitLabel: 'Unidade 01',
+    shortLabel: 'Riacho Fundo I',
+    name: 'Gomes Gás - Riacho Fundo I',
+    region: 'Riacho Fundo I - DF',
+    address: 'Riacho Fundo I, CLN 5 Bloco K, Lotes 3/4 — Riacho Fundo, Brasília - DF, 71805-531',
+    hours: 'Seg a Sáb: 07:00–20:30 | Dom: 07:00–15:00',
+    phone: '(61) 3399-6898',
+    phoneTel: '6133996898',
+    whatsapp: '(61) 98491-1805',
+    whatsappLink:
+      'https://wa.me/5561984911805?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20g%C3%A1s%20na%20unidade%20Riacho%20Fundo%20I.',
+    mapQuery: 'Riacho Fundo I CLN 5 Bloco K, Brasília - DF, 71805-531',
+    mapsUrl:
+      'https://www.google.com/maps/search/?api=1&query=Riacho+Fundo+I+CLN+5+Bloco+K+lotes+3%2F4+Bras%C3%ADlia+DF+71805-531',
+  },
   {
     id: 'estrutural',
     unitLabel: 'Unidade Geral',
@@ -45,23 +63,6 @@ export const DEPOT_LOCATIONS: DepotLocation[] = [
     mapQuery: 'St. Leste Quadra 01 conjunto 04 lote 23, Cidade Estrutural, Brasília - DF, 71266-030',
     mapsUrl:
       'https://www.google.com/maps/search/?api=1&query=St.+Leste+Quadra+01+conjunto+04+lote+23+Cidade+Estrutural+Bras%C3%ADlia+DF+71266-030',
-  },
-  {
-    id: 'riacho-fundo',
-    unitLabel: 'Unidade 02',
-    shortLabel: 'Riacho Fundo I',
-    name: 'Gomes Gás - Riacho Fundo I',
-    region: 'Riacho Fundo I - DF',
-    address: 'Riacho Fundo I, CLN 5 Bloco K, Lotes 3/4 — Riacho Fundo, Brasília - DF, 71805-531',
-    hours: 'Seg a Sáb: 07:00–20:30 | Dom: 07:00–15:00',
-    phone: '(61) 3399-6898',
-    phoneTel: '6133996898',
-    whatsapp: '(61) 98491-1805',
-    whatsappLink:
-      'https://wa.me/5561984911805?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20g%C3%A1s%20na%20unidade%20Riacho%20Fundo%20I.',
-    mapQuery: 'Riacho Fundo I CLN 5 Bloco K, Brasília - DF, 71805-531',
-    mapsUrl:
-      'https://www.google.com/maps/search/?api=1&query=Riacho+Fundo+I+CLN+5+Bloco+K+lotes+3%2F4+Bras%C3%ADlia+DF+71805-531',
   },
   {
     id: 'vicente-pires',
@@ -128,15 +129,15 @@ export const DEPOT_LOCATIONS: DepotLocation[] = [
   },
   {
     id: 'ceilandia',
-    unitLabel: 'Unidade 06 • 24h',
-    shortLabel: 'Ceilândia (24h)',
+    unitLabel: 'Unidade 06',
+    shortLabel: 'Ceilândia',
     name: 'Gomes Gás - Ceilândia',
     region: 'Ceilândia - DF',
     category: 'Companhia de gás',
     rating: '5,0',
     ratingCount: 2,
     address: 'St. N QNN 05, Conj. E, Lote 03 — Ceilândia, Brasília - DF, 72225-055',
-    hours: 'Aberto 24 horas',
+    hours: 'Seg a Sáb: 08:00–20:00 | Dom: 08:00–15:00',
     phone: '(61) 99420-3082',
     phoneTel: '61994203082',
     whatsapp: '(61) 99420-3082',
@@ -182,7 +183,7 @@ export const PRODUCTS: Product[] = [
     badge: 'EMPILHADEIRAS',
     subtitle: 'ESPECIALMENTE PROJETADO PARA EMPILHADEIRAS!',
     description: 'Cilindro de 20kg com válvula específica para empilhadeiras industriais, garantindo rendimento e segurança certificada pela ANP.',
-    image: '/images/opt/p20.jpg',
+    image: gasP20Img,
     availability: 'Pronta Entrega',
     popular: true,
   },
@@ -196,22 +197,6 @@ export const PRODUCTS: Product[] = [
     availability: 'Pronta Entrega',
     popular: true,
   },
-  {
-    id: 'p8',
-    name: 'Gás P8',
-    subtitle: 'PRÁTICO E NA MEDIDA CERTA!',
-    description: 'Recarga residencial intermediária - 8kg, ideal para espaços compactos e menor consumo.',
-    image: '/images/opt/p8.jpg',
-    availability: 'Pronta Entrega',
-  },
-  {
-    id: 'kit-registro',
-    name: 'Kit Registro e Regulador',
-    subtitle: 'SEGURANÇA ABSOLUTA CONTRA VAZAMENTOS!',
-    description: 'Regulador de pressão certificado e mangueira normatizada ABNT NBR 8613.',
-    image: '/images/opt/kit-registro.jpg',
-    availability: 'Pronta Entrega',
-  },
 ];
 
 export const SERVICE_AREAS: ServiceArea[] = [
@@ -223,7 +208,10 @@ export const SERVICE_AREAS: ServiceArea[] = [
   { id: '6', name: 'Park Way' },
   { id: '7', name: 'Guará I e II' },
   { id: '8', name: 'Lúcio Costa' },
-  { id: '9', name: 'Setor de Chácaras e Condomínios' },
+  { id: '9', name: 'Colônia Agrícola Guará Park' },
+  { id: '10', name: 'Colônia Agrícola Sucupira' },
+  { id: '11', name: 'Colônia Agrícola Canegae' },
+  { id: '12', name: 'Setor de Chácaras Lúcio Costa' },
 ];
 
 export const PAYMENT_METHODS: PaymentMethod[] = [
@@ -237,43 +225,59 @@ export const PAYMENT_METHODS: PaymentMethod[] = [
 export const REVIEWS: Review[] = [
   {
     id: '1',
-    author: 'Luiza Da Silva',
-    reviewsCount: 5,
+    author: 'Iara Ramos',
+    reviewsCount: 6,
     stars: 5,
-    date: 'Recentemente',
-    comment: 'Melhor atendimento da região! Entrega super rápida e entregador muito gentil.',
+    date: 'um mês atrás',
+    comment: 'Ótimo atendimento e a entrega foi super rápida. Estou satisfeita com o serviço prestado. Gratidão!',
   },
   {
     id: '2',
-    author: 'Yoshio Freire Kataoka',
-    reviewsCount: 3,
+    author: 'RF Elevadores',
+    reviewsCount: 2,
     stars: 5,
-    date: 'Recentemente',
-    comment: 'Excelente atendimento! Top! O botijão chegou novinho e instalado com teste de vazamento.',
+    date: '2 semanas atrás',
+    comment: 'Sou cliente fiel da Gomes Gás, excelente atendimento entrega muito rápida e entregador muito educado e solícito.',
   },
   {
     id: '3',
-    author: 'Wellington Silva',
-    reviewsCount: 8,
+    author: 'Gabriela Araújo',
+    reviewsCount: 7,
     stars: 5,
-    date: '1 mês atrás',
-    comment: 'Sempre peço na Gomes Gás. O atendimento é rápido, o preço é justo e a entrega é imbatível! Recomendo!',
+    date: 'uma semana atrás',
+    comment: 'Atendimento muito bom e entrega rápida. Além disso, o gás é duradouro. Compro e indico.',
   },
   {
     id: '4',
-    author: 'Ana Paula Souza',
-    reviewsCount: 4,
+    author: 'Assis Silva',
+    reviewsCount: 1,
     stars: 5,
-    date: '3 meses atrás',
-    comment: 'Super recomendo! O rapaz instalou o botijão, fez o teste com espuma e foi muito atencioso. Nota 10!',
+    date: '3 semanas atrás',
+    comment: 'O pessoal é bacana o atendimento é rápido e os rapazes são muito gente fina',
   },
   {
     id: '5',
-    author: 'Bruno Mendes',
-    reviewsCount: 6,
+    author: 'Juju dos Remédios',
+    reviewsCount: 1,
     stars: 5,
-    date: '5 meses atrás',
-    comment: 'Entrega rápida de verdade, chegou em cerca de 15 minutos. E aceitam o cartão auxílio gás do DF e PIX sem complicação.',
+    date: 'uma semana atrás',
+    comment: 'Sempre compro com eles a mais de 2 anos... a entrega e rápida.',
+  },
+  {
+    id: '6',
+    author: 'Tatianemarques Taty',
+    reviewsCount: 1,
+    stars: 5,
+    date: '2 semanas atrás',
+    comment: 'Entrega muito rápido, e o moço super educado!',
+  },
+  {
+    id: '7',
+    author: 'Laurinha',
+    reviewsCount: 5,
+    stars: 5,
+    date: 'um ano atrás',
+    comment: 'Entrega rápida. Esperei apenas 5 minutos',
   },
 ];
 
@@ -286,7 +290,7 @@ export const FAQS: FAQ[] = [
   {
     id: 'faq-2',
     question: 'Quais os horários de funcionamento da Gomes Gás?',
-    answer: 'Na Cidade Estrutural atendemos de Segunda a Sábado das 08h às 20h e Domingo das 08h às 15h. No Riacho Fundo I das 07h às 20h30 (Dom 07h às 15h), em Vicente Pires das 08h às 20h (Dom até 14h), Park Way até 19h, Asa Sul e Norte até 18h, e na unidade Ceilândia atendimento 24 horas!',
+    answer: 'Na Cidade Estrutural atendemos de Segunda a Sábado das 08h às 20h e Domingo das 08h às 15h. No Riacho Fundo I das 07h às 20h30 (Dom 07h às 15h), em Vicente Pires das 08h às 20h (Dom até 14h), Park Way até 19h e Asa Sul e Norte até 18h.',
   },
   {
     id: 'faq-3',

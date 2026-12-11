@@ -40,7 +40,7 @@ export default function Hero() {
 
             {/* Subtext */}
             <p className="text-gray-700 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed font-sans">
-              Revendedor autorizado <strong className="text-gray-900">Nacional Gás</strong> certificado pela <strong className="text-gray-900">ANP</strong> com garantia de procedência e lacre de segurança. Atendemos com botijões P8, P13, P20 e P45 direto na sua porta!
+              Revendedor autorizado <strong className="text-gray-900">Nacional Gás</strong> certificado pela <strong className="text-gray-900">ANP</strong> com garantia de procedência e lacre de segurança. Atendemos com botijões P13, P20 e P45 direto na sua porta!
             </p>
 
             {/* Action buttons — Número da Estrutural como geral da página */}

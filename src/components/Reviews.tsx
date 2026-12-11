@@ -117,9 +117,22 @@ export default function Reviews() {
                 }}
               >
                 {REVIEWS.map((review, idx) => {
-                  const init = review.author.split(' ').map((n) => n[0]).join('');
+                  const init = review.author
+                    .split(' ')
+                    .filter(Boolean)
+                    .slice(0, 2)
+                    .map((n) => n[0])
+                    .join('')
+                    .toUpperCase();
                   const isLiked = !!likedIds[review.id];
                   const isShared = sharedId === review.id;
+                  const avatarColor =
+                    review.id === '1' ? 'bg-emerald-700' :
+                    review.id === '2' ? 'bg-blue-700' :
+                    review.id === '3' ? 'bg-amber-600' :
+                    review.id === '4' ? 'bg-orange-600' :
+                    review.id === '5' ? 'bg-teal-700' :
+                    review.id === '6' ? 'bg-cyan-700' : 'bg-[#b8181f]';
                   return (
                     <div
                       key={review.id}
@@ -133,21 +146,18 @@ export default function Reviews() {
                           <div className="flex items-center space-x-3">
                             <div
                               aria-hidden="true"
-                              className={`w-12 h-12 rounded-full flex items-center justify-center font-black text-white text-base shadow-sm ${
-                                review.id === '1' ? 'bg-emerald-700' :
-                                review.id === '2' ? 'bg-amber-700' :
-                                review.id === '3' ? 'bg-blue-700' :
-                                review.id === '4' ? 'bg-purple-700' : 'bg-red-700'
-                              }`}
+                              className={`w-12 h-12 rounded-full flex items-center justify-center font-black text-white text-base shadow-sm shrink-0 ${avatarColor}`}
                             >
                               {init}
                             </div>
                             <div>
                               <div className="flex items-center space-x-1.5">
                                 <h3 className="font-extrabold text-gray-900 text-base">{review.author}</h3>
-                                <CheckCircle2 className="w-4 h-4 text-blue-700" aria-hidden="true" />
+                                <CheckCircle2 className="w-4 h-4 text-blue-700 shrink-0" aria-hidden="true" />
                               </div>
-                              <p className="text-xs text-gray-600 font-medium">{review.reviewsCount} avaliações</p>
+                              <p className="text-xs text-gray-600 font-medium">
+                                {review.reviewsCount === 1 ? '1 avaliação' : `${review.reviewsCount} avaliações`}
+                              </p>
                             </div>
                           </div>
 

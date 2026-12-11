@@ -30,7 +30,10 @@ export default function OptimizedImg({
   ...imgProps
 }: OptimizedImgProps) {
   const derivedWebp =
-    webpSrc || (src.endsWith('.jpg') || src.endsWith('.jpeg') ? src.replace(/\.(jpg|jpeg)$/i, '.webp') : undefined);
+    webpSrc ||
+    (src.startsWith('/images/opt/') && (src.endsWith('.jpg') || src.endsWith('.jpeg'))
+      ? src.replace(/\.(jpg|jpeg)$/i, '.webp')
+      : undefined);
 
   if (!derivedWebp) {
     return <img src={src} alt={alt} {...imgProps} />;

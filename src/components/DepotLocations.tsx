@@ -4,7 +4,7 @@ import WhatsAppIcon from './WhatsAppIcon';
 import { DEPOT_LOCATIONS } from '../data';
 
 export default function DepotLocations() {
-  const [selectedUnitId, setSelectedUnitId] = useState<string>(DEPOT_LOCATIONS[0].id);
+  const [selectedUnitId, setSelectedUnitId] = useState<string>('riacho-fundo');
 
   const selectedUnit =
     DEPOT_LOCATIONS.find((unit) => unit.id === selectedUnitId) || DEPOT_LOCATIONS[0];
@@ -27,7 +27,7 @@ export default function DepotLocations() {
           </span>
           <h2 id="unidades-heading" className="text-3xl sm:text-5xl font-black tracking-tight leading-tight">
             <span className="block text-[#b8181f]">
-              Estamos em {DEPOT_LOCATIONS.length} unidades
+              Estamos sempre
             </span>
             <span className="block text-amber-500">perto de você</span>
           </h2>
